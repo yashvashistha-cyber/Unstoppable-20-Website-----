@@ -1,0 +1,10 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore VS Code settings
+.vscode/
+
+# Do NOT ignore images or assets — all must be committed to GitHub for Vercel
+# assets/ folder is intentionally included
